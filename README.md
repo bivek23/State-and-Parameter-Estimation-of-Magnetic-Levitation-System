@@ -1,12 +1,13 @@
-## System Overview
-
-![System Overview](magnetic_levitator.svg)
 
 # SINDy-MHE-framework-for-nonlinear-dynamical-systems
 
 ## Overview
 
 This repository presents a data-driven framework for nonlinear Magnetic Levitation (MagLev) system modeling and state estimation by combining Sparse Identification of Nonlinear Dynamics (SINDy) with Moving Horizon Estimation (MHE).
+
+## System Overview
+
+![System Overview](magnetic_levitator.svg)
 
 ## Features
 
