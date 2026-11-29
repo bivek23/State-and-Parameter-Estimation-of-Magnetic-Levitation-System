@@ -1,3 +1,7 @@
+## System Overview
+
+![System Overview](figures/system_overview.png)
+
 # SINDy-MHE-framework-for-nonlinear-dynamical-systems
 
 ## Overview
