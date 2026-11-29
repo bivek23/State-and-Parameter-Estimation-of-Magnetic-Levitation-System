@@ -7,8 +7,6 @@ This repository presents a data-driven framework for nonlinear Magnetic Levitati
 
 ## System Overview
 
-![System Overview](magnetic_levitator.svg)
-
 <p align="center">
   <img src="magnetic_levitator.svg" width="700">
 </p>
