@@ -56,13 +56,7 @@ The estimator reconstructs:
 
 ## Repository Contents
 
-- `main.m` – Main simulation script
-- `system_MHE.m` – SINDy-based system dynamics
-- `system_numeric.m` – Ground truth nonlinear model
-- `system_discrete_MHE.m` – Numerical integration
-- `costfunction_MHE.m` – MHE objective function
-- `nonlinearconstraints_MHE.m` – MHE constraints
-- `sindy_library_maglev2.m` – Candidate function library
+- FinalCode_10.mlx : MATLAB code
 
 ## Results
 
