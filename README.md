@@ -9,6 +9,14 @@ This repository presents a data-driven framework for nonlinear Magnetic Levitati
 
 ![System Overview](magnetic_levitator.svg)
 
+<p align="center">
+  <img src="magnetic_levitation.svg" width="700">
+</p>
+
+<p align="center">
+  <em>Figure 1. Magnetic Levitation System.</em>
+</p>
+
 ## Features
 
 - Generation of multiple nonlinear MagLev trajectories under PID control.
