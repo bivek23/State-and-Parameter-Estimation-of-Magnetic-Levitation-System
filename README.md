@@ -1,6 +1,6 @@
 ## System Overview
 
-![System Overview](magneticlevitator.svg)
+![System Overview](magnetic_levitator.svg)
 
 # SINDy-MHE-framework-for-nonlinear-dynamical-systems
 
