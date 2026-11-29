@@ -56,7 +56,7 @@ The estimator reconstructs:
 
 ## Repository Contents
 
-- FinalCode_10.mlx : MATLAB code
+- magnetic_levitator.mlx : MATLAB code
 
 ## Results
 
